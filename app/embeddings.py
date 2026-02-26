@@ -36,10 +36,16 @@ def get_qdrant_client() -> QdrantClient:
     """Lazy-load the Qdrant client."""
     global _client
     if _client is None:
-        _client = QdrantClient(
-            host=settings.QDRANT_HOST,
-            port=settings.QDRANT_PORT,
-        )
+        if settings.QDRANT_URL:
+            _client = QdrantClient(
+                url=settings.QDRANT_URL,
+                api_key=settings.QDRANT_API_KEY,
+            )
+        else:
+            _client = QdrantClient(
+                host=settings.QDRANT_HOST,
+                port=settings.QDRANT_PORT,
+            )
     return _client
 
 

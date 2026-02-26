@@ -1,12 +1,7 @@
-"""FastAPI application for UK Regulatory RAG.
+"""FastAPI application for UK Regulatory RAG."""
 
-Endpoints:
-  GET  /           — Chat UI
-  POST /api/chat   — RAG query endpoint
-  GET  /api/stats  — Collection statistics
-  GET  /api/health — Health check
-"""
-
+import os
+from pathlib import Path
 from fastapi import FastAPI, Request
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
@@ -22,8 +17,10 @@ app = FastAPI(
     version="1.0.0",
 )
 
-# Mount static files and templates
-app.mount("/static", StaticFiles(directory="static"), name="static")
+# Mount static files only if directory exists
+if os.path.isdir("static"):
+    app.mount("/static", StaticFiles(directory="static"), name="static")
+
 templates = Jinja2Templates(directory="templates")
 
 
@@ -43,13 +40,11 @@ class ChatResponse(BaseModel):
 
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
-    """Serve the chat interface."""
     return templates.TemplateResponse("index.html", {"request": request})
 
 
 @app.post("/api/chat", response_model=ChatResponse)
 async def chat(req: ChatRequest):
-    """Process a RAG query and return a cited answer."""
     result = rag_query(
         query=req.query,
         top_k=req.top_k,
@@ -66,11 +61,42 @@ async def chat(req: ChatRequest):
 
 @app.get("/api/stats")
 async def stats():
-    """Return collection statistics."""
     return get_collection_stats()
 
 
 @app.get("/api/health")
 async def health():
-    """Health check endpoint."""
     return {"status": "healthy", "service": "uk-regulatory-rag"}
+
+
+@app.post("/api/ingest")
+async def ingest():
+    """One-time ingestion endpoint. Run once after deployment."""
+    from app.chunker import process_document
+    from app.embeddings import ensure_collection, embed_chunks, upsert_chunks
+    from app.config import settings
+
+    SOURCE_MAP = {
+        "gdpr.txt": "GDPR (UK)",
+        "fca_handbook.txt": "FCA Handbook",
+        "companies_act.txt": "Companies Act 2006",
+    }
+
+    data_dir = Path("data")
+    if not data_dir.exists():
+        return {"error": "data/ directory not found"}
+
+    ensure_collection()
+    total = 0
+    results = []
+
+    for filepath in sorted(data_dir.glob("*.txt")):
+        source = SOURCE_MAP.get(filepath.name, filepath.stem)
+        chunks = process_document(str(filepath), source, settings.CHUNK_SIZE, settings.CHUNK_OVERLAP)
+        if chunks:
+            embeddings = embed_chunks(chunks)
+            upsert_chunks(chunks, embeddings)
+            total += len(chunks)
+            results.append({"source": source, "chunks": len(chunks)})
+
+    return {"status": "complete", "total_chunks": total, "documents": results}

@@ -1,0 +1,1732 @@
+FCA HANDBOOK - KEY REGULATORY SECTIONS
+
+============================================================
+
+
+Section: PRIN 1.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+PRIN 1.1 Application and purpose
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View PRIN 1.1 as PDF
+Updated: 06/12/23
+View PRIN 1 as PDF
+Updated: 06/12/23
+View PRIN as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+) apply in whole or in part to every
+. The application of the
+Annex II benchmark administrators
+(Rules about application) specifies to whom, to what and where the
+also apply to certain
+payment service providers
+electronic money issuers
+sets out the application of the
+. The references to a
+are a general statement of the fundamental obligations of
+to whom they apply
+regulatory system
+They derive their authority from the
+rule-making powers as set out in the
+, including as applied by the
+Payment Services Regulations
+Electronic Money Regulations
+statutory objectives
+In substance, the
+express the main dimensions of the "fit and proper" standard set for
+threshold condition
+5 (Suitability), although they do not derive their authority from that standard or exhaust its implications. Being ready, willing and organised to abide by the
+is therefore a critical factor in applications for
+Part 4A permission
+, and breaching the
+may call into question whether a
+Part 4A permission
+is still fit and proper.
+authorised or registered under the
+Payment Services Regulations
+Electronic Money Regulations
+, the relevant “fit and proper standards” are the standards set in those Regulations.
+3 (Management and control), 4 (Financial prudence) and (in so far as it relates to disclosing to the
+) 11 (Relations with regulators) take into account the activities of members of a
+. Compliance by another
+3, 4 and 11 can also be affected by the activities of other
+who are members of their
+This does not mean that, for example, inadequacy of a
+member's risk management systems or resources will automatically lead to a
+3 or 4. Rather, the potential impact of a
+member's activities (and, for example, risk management systems operating on a
+basis) will be relevant in determining the adequacy of the
+risk management systems or resources respectively.
+1 (Integrity), 2 (Skill, care and diligence) and 3 (Management and control) apply to world-wide activities in a
+prudential context
+5 (Market conduct) applies to world-wide activities which might have a negative effect on confidence in the
+UK financial system
+. In considering whether to take regulatory action under these
+in relation to activities carried on outside the
+will take into account the standards expected in the market in which the
+11 (Relations with regulators) applies to world-wide activities; in considering whether to take regulatory action under
+11 in relation to cooperation with an overseas regulator, the
+will have regard to the extent of, and limits to, the duties owed by the
+to that regulator. (
+4 (Financial prudence) also applies to world-wide activities.)
+(Principles : MiFID Business) provides
+on the application of the
+liable to disciplinary sanctions. In determining whether a
+has been breached it is necessary to look to the standard of conduct required by the
+in question. Under each of the
+the onus will be on the
+has been at fault in some way. What constitutes "fault" varies between different
+1 (Integrity), for example, the
+would need to demonstrate a lack of integrity in the conduct of a
+2 (Skill, care and diligence) a
+would be in breach if it was shown to have failed to act with due skill, care and diligence in the conduct of its business. Similarly, under
+3 (Management and control) a
+would not be in breach simply because it failed to control or prevent unforeseeable risks; but a breach would occur if the
+had failed to take reasonable care to organise and control its affairs responsibly or effectively.
+are also relevant to the
+powers of information-gathering, to vary a
+Part 4A permission
+or authorisation or registration under the
+Payment Services Regulations
+Electronic Money Regulations
+,  and of investigation and intervention, and provide a basis on which the
+may apply to a court for an
+or restitution order or require a
+to make restitution. However, the
+do not give rise to actions for damages by a
+Some of the other
+deal with the bearing of the
+upon particular circumstances. However, since the
+are also designed as a general statement of regulatory requirements applicable in new or unforeseen situations, and in situations in which there is no need for
+onshored regulations
+should not be viewed as exhausting the implications of the
+on the responsibilities of providers and distributors for the fair treatment of
+
+
+Section: PRIN 1.2
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+PRIN 1.2 Clients and the Principles
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View PRIN 1.2 as PDF
+Updated: 06/12/23
+View PRIN 1 as PDF
+Updated: 06/12/23
+View PRIN as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+6 (Customers' interests), 7 (Communications with clients), 8 (Conflicts of interest), 9 (Customers: relationships of trust), 10 (Clients’ assets) and 12 (Consumer Duty)
+impose requirements on
+expressly in relation to their
+. These requirements depend, in part, on the characteristics of the
+concerned. This is because what is "due regard" (in
+6 and 7), "fairly" (in
+6 and 8), "clear, fair and not misleading" (in
+7), "reasonable care" (in
+9), “adequate” (in
+10) or “good outcomes” (in
+12) will, of course, depend on those characteristics.
+with or for whom the
+is carrying on an activity is acting through an agent, the ability of the
+to treat the agent as its
+(Agent as client) will not be available. For example, if a
+general insurance contract
+through a general insurance broker who is acting as agent for a disclosed
+must comply with the
+
+
+Section: PRIN 2.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+PRIN 2.1 The Principles
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View PRIN 2.1 as PDF
+Updated: 17/01/24
+View PRIN 2 as PDF
+Updated: 17/01/24
+View PRIN as PDF
+Updated: 17/01/24
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+must conduct its business with integrity.
+Skill, care and diligence
+must conduct its business with due skill, care and diligence.
+Management and control
+must take reasonable care to organise and control its affairs responsibly and effectively, with adequate risk management systems.
+Financial prudence
+must maintain adequate financial resources.
+must observe proper standards of market conduct.
+Customers' interests
+must pay due regard to the interests of its
+and treat them fairly.
+Communications with clients
+must pay due regard to the information needs of its
+, and communicate information to them in a way which is clear, fair and not misleading.
+Conflicts of interest
+must manage conflicts of interest fairly, both between itself and its
+Customers: relationships of trust
+must take reasonable care to ensure the suitability of its advice and discretionary decisions for any
+who is entitled to rely upon its judgment.
+must arrange adequate protection for
+assets when it is responsible for them.
+Relations with regulators
+must deal with its regulators in an open and cooperative way, and must disclose to the
+appropriately anything relating to the
+of which that regulator would reasonably expect notice.
+must act to deliver good outcomes for
+retail customers
+
+
+Section: SYSC 2.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+SYSC 2.1 Apportionment of Responsibilities
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View SYSC 2.1 as PDF
+Updated: 06/12/23
+View SYSC 2 as PDF
+Updated: 06/12/23
+View SYSC as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+must take reasonable care to maintain
+a clear and appropriate apportionment of significant responsibilities among
+in such a way that:
+is clear who has which of those responsibilities; and
+business and affairs of the
+be adequately monitored and controlled by the
+also consider the additional
+risk-centric governance arrangements for effective risk management contained
+role undertaken by a
+non-executive director
+For example, the role of a
+non-executive director
+friendly society
+extensive than in other
+non-executive director
+, his responsibility and therefore
+liability will be limited by the role that he undertakes.
+insurance distribution activities
+must allocate to a
+the function of ensuring the proper implementation of the policies and procedures approved in accordance with
+second paragraph of article 10(8) of the
+
+
+Section: SYSC 3.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+SYSC 3.1 Systems and controls
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View SYSC 3.1 as PDF
+Updated: 06/12/23
+View SYSC 3 as PDF
+Updated: 06/12/23
+View SYSC as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+must take reasonable care to establish and maintain such systems and controls as are appropriate to its business.
+The nature and extent of the systems and controls which a
+will need to maintain under
+will depend upon a variety of factors including:
+the nature, scale and complexity of its business;
+the diversity of its operations, including geographical diversity;
+the volume and size of its transactions; and
+the degree of risk associated with each area of its operation.
+To enable it to comply with its obligation to maintain appropriate systems and controls, a
+should carry out a regular review of them.
+The areas typically covered by the systems and controls referred to in
+are those identified in
+. Detailed requirements regarding systems and controls relevant to particular business areas or particular types of
+are covered elsewhere in the
+should also consider the additional
+on risk-centric governance arrangements for effective risk management contained in
+UK Corporate Governance Code
+is relevant to a
+appropriate regulator
+, in considering whether the
+obligations under
+have been met, will give it due credit for following corresponding provisions in the code
+and related guidance.
+has specific responsibilities regarding its
+appointed representatives
+or, where applicable, its
+SYSC 2.1.3  R (2)
+prescribes how a
+must allocate the function of overseeing the establishment and maintenance of systems and controls described in
+must employ personnel with the skills, knowledge and expertise necessary for the discharge of the responsibilities allocated to them.
+When complying with the
+competent employees rules
+must take into account the nature, scale and complexity of its business and the nature and range of financial services and activities undertaken in the course of that business.
+relating to the minimum knowledge and competence requirements in relation to
+insurance distribution activities
+The Training and Competence sourcebook (
+) contains additional
+relating to specified retail activities undertaken by a
+which are carrying on activities that are not subject to
+may nevertheless wish to take
+into account in complying with the competence requirements in
+who are not subject to  a qualification
+to pass a relevant examination from the list of appropriate qualifications
+maintained by the
+appropriate regulator
+will take that into account when assessing whether the
+has ensured that the
+satisfies the knowledge component of the
+competent employees rule
+insurance distribution activities
+must approve, implement and regularly review its internal policies and procedures in respect of its obligations under
+first paragraph of article 10(8) of the
+prescribes how a
+must allocate the function of ensuring the proper implementation of the policies and procedures approved in accordance with
+
+
+Section: SYSC 3.2
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+SYSC 3.2 Areas covered by systems and controls
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View SYSC 3.2 as PDF
+Updated: 06/12/23
+View SYSC 3 as PDF
+Updated: 06/12/23
+View SYSC as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+This section covers some of the main issues which a
+is expected to consider in establishing and maintaining the systems and controls appropriate to its business, as required by
+reporting lines should be clear and appropriate having regard to the nature, scale and complexity of its business. These reporting lines, together with clear management responsibilities, should be communicated as appropriate within the
+is likely to delegate many functions and tasks for the purpose of carrying out its business. When functions or tasks are delegated, either to
+appointed representatives
+or, where applicable, its
+, appropriate safeguards should be put in place.
+When there is delegation, a
+should assess whether the recipient is suitable to carry out the delegated function or task, taking into account the degree of responsibility involved.
+The extent and limits of any delegation should be made clear to those concerned.
+There should be arrangements to supervise delegation, and to monitor the discharge of delegates functions or tasks.
+If cause for concern arises through supervision and monitoring or otherwise, there should be appropriate follow-up action at an appropriate level of seniority within the
+relevant to delegation within the
+is also relevant to external delegation ('outsourcing'). A
+cannot contract out its regulatory obligations. So, for example, under
+should take reasonable care to supervise the discharge of outsourced functions by its contractor.
+should take steps to obtain sufficient information from its contractor to enable it to assess the impact of outsourcing on its systems and controls.
+Where it is made possible and appropriate by the nature, scale and complexity of its business, a
+should segregate the duties of individuals and departments in such a way as to reduce opportunities for
+or contravention of requirements and standards under the
+regulatory system
+. For example, the duties of front-office and back-office staff should be segregated so as to prevent a single individual initiating, processing and controlling transactions.
+must take reasonable care to establish and maintain effective systems and controls for compliance with applicable requirements and standards under the
+regulatory system
+and for countering the risk that the
+might be used to further
+must ensure that these systems and controls:
+enable it to identify, assess, monitor and manage
+money laundering
+are comprehensive and proportionate to the nature, scale and complexity of its activities.
+Money laundering
+risk" is the risk that a
+may be used to further
+money laundering
+to manage this risk effectively will increase the risk to society of crime and terrorism.
+must carry out regular assessments of the adequacy of these systems and controls to ensure that it continues to comply with
+may also have separate obligations to comply with relevant legal requirements, including the
+Terrorism Act 2000,
+Proceeds of Crime Act 2002
+Money Laundering Regulations
+are not relevant for the purposes of regulation 76(6) or 86(2)
+Money Laundering Regulations
+of the Proceeds of Crime Act 2002 or
+of the Terrorism Act 2000.
+, when considering whether a breach of its
+on systems and controls against
+money laundering
+has occurred, will have regard to whether a
+has followed relevant provisions in the guidance for the
+financial sector issued by the Joint Money Laundering Steering Group.
+In identifying its
+money laundering
+risk and in establishing the nature of these systems and controls, a
+should consider a range of factors, including:
+its customer, product and activity profiles;
+its distribution channels;
+the complexity and volume of its transactions;
+its processes and systems; and
+its operating environment.
+should ensure that the systems and controls include:
+appropriate training for its employees in relation to
+money laundering
+appropriate provision of information to its
+and senior management, including a report at least annually by that
+money laundering reporting officer
+) on the operation and effectiveness of those systems and controls;
+appropriate documentation of its risk management policies and risk profile in relation to
+money laundering
+, including documentation of its application of those policies (see
+appropriate measures to ensure that
+money laundering
+risk is taken into account in its day-to-day operation, including in relation to:
+the development of new products;
+the taking-on of new customers; and
+changes in its business profile; and
+appropriate measures to ensure that procedures for identification of new customers do not unreasonably deny access to its services to potential customers who cannot reasonably be expected to produce detailed evidence of identity.
+must allocate to a
+(who may also be the
+money laundering reporting officer
+) overall responsibility within the
+for the establishment and maintenance of effective anti-
+money laundering
+systems and controls.
+appoint an individual as
+, with responsibility for oversight of its compliance with the
+on systems and controls against
+money laundering
+has a level of authority and independence within the
+and access to resources and information sufficient to enable him to carry out that responsibility.
+is to act as the focal point for all activity within the
+relating to anti-
+money laundering
+will be based in the
+can take to reduce the risk that it might be used to further
+(Financial Crime Guide: A firm’s guide to countering financial crime risks) and
+(Financial Crime Thematic Reviews)
+Depending on the nature, scale and complexity of its business, it may be appropriate for a
+to have a separate compliance function. The organisation and responsibilities of a compliance function should be documented. A compliance function should be staffed by an appropriate number of competent staff who are sufficiently independent to perform their duties objectively. It should be adequately resourced and should have unrestricted access to the
+relevant records as well as ultimate recourse to its
+must allocate to a
+the function of:
+having responsibility for oversight of the
+reporting to the
+in respect of that responsibility.
+(1) "compliance" means compliance with the
+obligations under the
+regulatory system
+in relation to which the
+has responsibility.
+controlled function
+compliance oversight function
+, of acting in the capacity of a
+to whom this function is allocated.
+In relation to business done at Lloyd’s, the
+must allocate to a
+the function of having responsibility for overseeing the conduct of business standards required of
+has responsibility.
+Depending on the nature, scale and complexity of its business, it may be appropriate for a
+to have a separate risk assessment function responsible for assessing the risks that the
+faces and advising the
+The organisation and responsibilities of a risk assessment function should be documented. The function should be adequately resourced and staffed by an appropriate number of competent staff who are sufficiently independent to perform their duties objectively.
+The term 'risk assessment function' refers to the generally understood concept of risk assessment within a
+, that is, the function of setting and controlling risk exposure. The risk assessment function is not an
+controlled function
+it may fall under the
+chief risk officer
+controlled function
+Paragraphs (1) and (3) do not apply to a
+Solvency II firm
+and (2) only applies as if the term ‘risk assessment function’ was replaced by ‘risk management function’.
+Solvency II firms
+are subject to requirements for an effective risk management system in PRA Rulebook: Solvency II firms: Conditions Governing Business 3.
+Also, PRA Rulebook: Solvency II firms: Insurance Senior Management Functions makes the chief risk function a
+PRA controlled function
+.  The chief risk function is the function of having responsibility for overall management of the risk management system, as specified in PRA Rulebook: Solvency II firms: Conditions Governing Business 3.
+will take the requirements in (5) and (6) into account.
+arrangements should be such as to furnish its
+with the information it needs to play its part in identifying, measuring, managing and controlling risks of regulatory concern. Three factors will be the relevance, reliability and timeliness of that information.
+Risks of regulatory concern are those risks which relate to the fair treatment of the
+, to the protection of
+, to effective competition and to the integrity of the
+UK financial system
+. Risks which are relevant to the integrity of the
+UK financial system
+include risks which relate to its soundness, stability and resilience and to the use of the system in connection with
+It is the responsibility of the
+to decide what information is required, when, and for whom, so that it can organise and control its activities and can comply with its regulatory obligations. The detail and extent of information required will depend on the nature, scale and complexity of the business.
+systems and controls should enable it to satisfy itself of the suitability of anyone who acts for it.
+includes assessing an individual's honesty, and competence. This assessment should normally be made at the point of recruitment. An individual's honesty need not normally be revisited unless something happens to make a fresh look appropriate.
+Any assessment of an individual's suitability should take into account the level of responsibility that the individual will assume within the
+. The nature of this assessment will generally differ depending upon whether it takes place at the start of the individual's recruitment, at the end of the probationary period (if there is one) or subsequently.
+The requirements on
+approved persons
+(Performance of regulated activities) and
+and the Senior Insurance Management Functions parts of the
+Depending on the nature, scale and complexity of its business, it may be appropriate for a
+to form an audit committee. An audit committee could typically examine management's process for ensuring the appropriateness and effectiveness of systems and controls, examine the arrangements made by management to ensure compliance with requirements and standards under the
+regulatory system
+, oversee the functioning of the internal audit function (if applicable - see
+) and provide an interface between management and the external auditors. It should have an appropriate number of
+non-executive directors
+and it should have formal terms of reference.
+Depending on the nature, scale and complexity of its business, it may be appropriate for a
+to delegate much of the task of monitoring the appropriateness and effectiveness of its systems and controls to an internal audit function. An internal audit function should have clear responsibilities and reporting lines to an audit committee or appropriate
+, be adequately resourced and staffed by competent individuals, be independent of the day-to-day activities of the
+and have appropriate access to a
+The term 'internal audit function' refers to the generally understood concept of internal audit within a
+, that is, the function of assessing adherence to and the effectiveness of internal systems and controls, procedures and policies. The internal audit function is not an
+controlled function
+itself, but for certain
+it may fall under the
+chief risk officer
+controlled function
+Paragraph (1) does not apply to
+Solvency II firms
+Solvency II firms
+are subject to a requirement in PRA Rulebook: Solvency II firms: Conditions Governing Business, rule 5 to have an effective internal audit function.
+Also, the PRA Rulebook: Solvency II firms: Insurance Senior Management Functions makes the chief internal audit function a
+PRA controlled function
+. The chief internal audit function is the function of having responsibility for management of the internal audit function specified in PRA Rulebook: Solvency II firms: Conditions Governing Business, rule 5.
+will take the requirements in (4) and (5) into account.
+should plan its business appropriately so that it is able to identify, measure, manage and control risks of regulatory concern (see
+SYSC 3.2.11  G (2)
+, depending on the nature, scale and complexity of their business, it may be appropriate to have business plans or strategy plans documented and updated on a regular basis to take account of changes in the business environment.
+It is possible that
+remuneration policies will from time to time lead to tensions between the ability of the
+to meet the requirements and standards under the
+regulatory system
+and the personal advantage of those who act for it. Where tensions exist, these should be appropriately managed. See also
+Solvency II Regulation
+(Article 275) and
+Guidelines on system of governance dated 28 January 2015 (EIOPA-BoS-14/253 EN)
+(Guidelines 9 and 10).
+Solvency II firm
+should have in place appropriate arrangements, having regard to the nature, scale and complexity of its business, to ensure that it can continue to function and meet its regulatory obligations in the event of unforeseen interruption.  These arrangements should be regularly updated and tested to ensure their effectiveness.
+Solvency II firms
+are subject to the business continuity requirements in PRA Rulebook: Solvency II firms: Conditions Governing Business, 2.6, and the
+will take those requirements into account.
+must take reasonable care to make and retain adequate records of matters and dealings (including accounting records) which are the subject of requirements and standards under the
+regulatory system
+Subject to (3) and to any other record-keeping
+, the records required by (1) or by such other
+must be capable of being reproduced in the English language on paper.
+records relate to business carried on from an establishment in a country or territory outside the
+, an official language of that country or territory may be used instead of the English language as required by (2).
+should have appropriate systems and controls in place to fulfil the
+regulatory and statutory obligations with respect to adequacy, access, periods of retention and security of records. The general principle is that records should be retained for as long as is relevant for the purposes for which they are made.
+relating to knowledge and competence record keeping requirements in relation to
+insurance distribution activities
+Detailed record-keeping requirements for different types of
+are to be found elsewhere in the
+. Schedule 1 to the Handbook is a consolidated schedule of these requirements.
+expectation on how a
+may take into account
+ESG financial considerations
+other financial considerations
+non-financial matters
+decision making, to demonstrate compliance with
+only applies where the
+decision could have a material impact on a
+returns and relates to a product where:
+the primary purpose is to provide an
+risk is borne by a
+who is a natural person or a
+relevant policyholder
+decision making, a
+should take into account
+ESG financial considerations
+other financial considerations
+over the period of time that the
+reasonably considers is needed to achieve the
+other financial considerations
+in (3) may include (but are not limited to) interest rate, liquidity, concentration, exchange rate, political and counterparty risks.
+decision making in relation to a product, a
+may take into account
+non-financial matters
+has good reason to consider that affected
+relevant policyholders
+would generally share the views on which the
+non-financial matters
+taking those matters into account would not involve a risk of a significant financial detriment to any affected
+(5) does not apply to a
+decision making in relation to a product (other than in relation to a
+pathway investment
+), that has been deliberately designed by the
+to take into account
+non-financial matters
+relevant policyholders
+make an active decision to select that product.
+
+
+Section: SYSC 4.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+SYSC 4.1 General requirements
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View SYSC 4.1 as PDF
+Updated: 06/12/23
+View SYSC 4 as PDF
+Updated: 06/12/23
+View SYSC as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+: ESMA has also issued guidelines under article 16(3) of the ESMA Regulation covering certain aspects of the MiFID compliance function requirements. See
+http://www.esma.europa.eu/content/Guidelines-certain-aspects-MiFID-compliance-function-requirements
+common platform firm
+MiFID Org Regulation
+applies, as summarised in
+apply as set out in the table below:
+Applicable rule or guidance
+General requirements
+Business continuity
+Persons who effectively direct the business
+Responsibility of senior personnel
+Nominations committee
+MiFID optional exemption firm
+third country firm
+in this chapter apply to them as if they were
+in accordance with
+those articles of the
+MiFID Org Regulation
+2.8AR and 3.2CR apply to them as if they were
+in accordance with
+must have robust governance arrangements, which include a clear organisational structure with well defined, transparent and consistent lines of responsibility, effective processes to identify, manage, monitor and report the risks it is or might be exposed to, and internal control mechanisms, including sound administrative and accounting procedures and effective control and safeguard arrangements for information processing systems.
+: article 74 (1) of
+(5) second paragraph of
+article 12(1)(a) of the
+, and article 18(1) of
+Without prejudice to the ability of the
+or any other relevant
+competent authority
+to require access to communications in accordance with
+common platform firm
+must have sound security mechanisms in place for the following, while maintaining the confidentiality of the data at all times:
+to guarantee the security and authentication of the means of transfer of information;
+to minimise the risk of data corruption and unauthorised access; and
+to prevent information leakage.
+article 16(5) third paragraph of
+full-scope UK AIFM
+must comply with the
+AIFM Remuneration Code
+: article 13(1) of
+full-scope UK AIFM
+must, in particular:
+have rules for personal transactions by its
+or for the holding or management of investments it invests on its own account;
+ensure that each transaction involving the
+may be reconstructed according to its origin, the parties to it, its nature, and the time and place at which it was effected; and
+ensure that the assets of the
+are invested in accordance with the
+instrument constituting the fund
+and the legal provisions in force.
+: article 18(1) second paragraph of
+UK UCITS management company
+must comply with the
+UCITS Remuneration Code
+: article 14a(1) of the
+UK UCITS management company
+must have appropriate procedures for its employees to report potential or actual breaches of
+provisions which implemented
+internally through a specific, independent and autonomous channel.
+: article 99d(5) of the
+(Guidance on Public Interest Disclosure Act: Whistleblowing) contains further
+on the effect of the
+Public Interest Disclosure Act 1998
+in the context of the relationship between
+common platform firm
+arrangements, processes and mechanisms referred to in
+must be comprehensive and proportionate to the nature, scale and complexity of the risks inherent in the business model and of
+common platform firm's
+activities and must take into account the specific technical criteria described in article 21(3) of the
+MiFID Org Regulation
+and whichever of the following is
+full-scope UK AIFM
+(AIFM Remuneration Code);
+(Dual-regulated firms Remuneration Code);
+to which the remuneration part of the
+applies) the remuneration part of the
+(for a firm to which
+(MIFIDPRU Remuneration Code).
+should take account of the comprehensiveness and proportionality
+(and as if "should" appeared in that
+instead of "must") as explained in
+management company
+full-scope UK AIFM
+, the arrangements, processes and mechanisms referred to in
+must also take account of the
+management company
+full-scope UK AIFM
+article 12(1) second paragraph of the
+and article 18(1) second paragraph of
+management company
+full-scope UK AIFM
+must have, and employ effectively, the resources and procedures that are necessary for the proper performance of its business activities.
+articles 12(1)(a) and 14(1)(c) of the
+and article 12(1)(c) of
+full-scope UK AIFM
+must use, at all times, adequate and appropriate human and technical resources that are necessary for the proper management of
+: article 18(1) first paragraph of
+Articles 16 to 29 of the
+AIFMD level 2 regulation
+provide detailed rules supplementing the
+provisions which implemented
+article 12(1) of
+articles 57 to 66 of the
+AIFMD level 2 regulation
+provide detailed rules supplementing the
+provisions which implemented
+articles 12 and 18 of
+(with the exception of a
+common platform firm
+who does not employ any
+who is required to be approved under
+(Approval for particular arrangements))
+must, taking into account the nature, scale and complexity of the business of the
+, and the nature and range of the financial services,
+claims management services
+activities undertaken in the course of that business:
+management company
+establish, implement and maintain decision-making procedures and an organisational structure which clearly and in a documented manner specifies reporting lines and allocates functions and responsibilities;
+establish, implement and maintain adequate internal control mechanisms designed to secure compliance with decisions and procedures at all levels of the
+establish, implement and maintain effective internal reporting and communication of information at all relevant levels of the
+management company
+) establish, implement and maintain effective internal reporting and communication of information at all relevant levels of the
+management company
+as well as effective information flows with any third party involved.
+articles 4(1) final paragraph, 4(1)(a), 4(1)(c) and 4(1)(d) of the
+UCITS implementing Directive
+common platform firm
+management company
+should take into account the decision-making procedures and effective internal reporting
+(and as if "should" appeared in those
+instead of "must") as explained in
+management company
+must establish, implement and maintain systems and procedures that are adequate to safeguard the security, integrity and confidentiality of information, taking into account the nature of the information in question.
+article 4(2) of the
+UCITS implementing Directive
+common platform firm
+must take reasonable steps to ensure continuity and regularity in the performance of its
+regulated activities
+. To this end the
+common platform firm
+must employ appropriate and proportionate systems, resources and procedures.
+management company
+must establish, implement and maintain an adequate business continuity policy aimed at ensuring, in the case of an interruption to its systems and procedures, that any losses are limited, the preservation of essential data and functions, and the maintenance of its
+regulated activities
+, or, in the case of a
+management company
+collective portfolio management
+or, where that is not possible, the timely recovery of such data and functions and the timely resumption of those activities.
+article 4(3) of the
+UCITS implementing Directive
+and article 85(2) of
+should take account of the business continuity
+) as if they were
+(and as if "should" appeared in those
+instead of "must") as explained in
+The matters dealt with in a business continuity policy should include:
+resource requirements such as people, systems and other assets, and arrangements for obtaining these resources;
+the recovery priorities for the
+communication arrangements for internal and external concerned parties (including the
+escalation and invocation plans that outline the processes for implementing the business continuity plans, together with relevant contact information;
+processes to validate the integrity of information affected by the disruption; and
+regular testing of the business continuity policy in an appropriate and proportionate manner in accordance with
+common platform firm
+with article 21(5) of the
+MiFID Org Regulation
+operator of an electronic system in relation to lending
+must have arrangements in place to ensure that
+facilitated by it will have a reasonable likelihood of being
+managed and administered, in accordance with the contract terms between the
+and its relevant borrower and lender customers
+, if at any time it ceases to manage and administer those
+Under (1), and wherever the requirement in (1) is referenced in the
+, the reference to
+non-P2P agreement
+The arrangements under (1) must not be designed to prefer any particular customers or class of customers for whom it manages and administers
+non-P2P agreements
+Arrangements that are required to be put in place under
+may include any one or more of the following
+entering into an arrangement with another
+that has the appropriate
+to take over the management and administration of
+if the operator ceases to
+operate the electronic system in relation to lending
+and, where appropriate:
+obtaining prior and informed consent from
+to fund the continued cost of management and administration of their respective loans, for example through increased commissions; and/or
+obtaining prior and informed consent from
+for the transfer of the service of managing and administration of
+holding sufficient collateral
+to cover the cost of management and administration while the loan book is wound down, ensuring that the collateral is held through a structure that is ring-fenced in the event of the
+managing the loan book in a way that ensures that income from
+facilitated by the
+is sufficient to cover the costs of managing and administering those agreements during the winding down process, taking into account the reduction of the loan pool and fee income from it.
+When designing its arrangements, a
+should take into account the general
+law to ensure that the insolvency of the
+does not prejudice the operation of arrangements that the
+has put in place.
+should consider the need to obtain professional advice on the adequacy of its arrangements. For example, a
+may benefit from obtaining legal advice or advice from a qualified insolvency practitioner on the likelihood of its arrangements securing the required outcome for continuity of management and administration of
+In assessing the adequacy of its arrangements, a
+should consider, in particular:
+whether any terms included in relevant contracts as part of its arrangements are enforceable, for example terms in customer, service and supplier contracts;
+the extent to which other practical obstacles could foreseeably prevent the implementation of the arrangements or frustrate the required outcome, including whether the
+will be likely to have sufficient financial resources to fund the implementation of the arrangements at the relevant time;
+whether the arrangements make adequate provision for any activities that are ancillary to the management and administration of
+upon which the required outcome is, or could be, dependent;
+whether, having regard to
+, its arrangements are designed so as not to produce a better outcome for its customers who are party to
+non-P2P agreements
+than for customers who are party to
+whether its arrangements take into account any relevant security arrangements in relation to loans; and
+whether its arrangements take into account any relevant tax arrangements for
+are reminded of the disclosure requirements in
+(Information concerning platform failure).
+may find it useful to refer to the
+Wind-down Planning Guide (
+) when designing their arrangements.
+In line with Principle 11 and
+(Communication with the appropriate regulator in accordance with Principle 11), a firm should notify the
+in writing if it is contemplating:
+ceasing to manage and administer
+facilitated by it;
+implementing its arrangements under
+implementing any other arrangements that have a similar purpose.
+operator of an electronic system in relation to lending
+must produce and keep up to date a
+P2P resolution manual
+which contains information about the
+that, in the event of the
+insolvency, would assist in resolving the
+business of management and administration of
+that it has facilitated. For these purposes, the reference to
+non-P2P agreement
+. It must, as a minimum, include a written explanation of each of the following:
+conducts the business of management and administration of
+that it has facilitated, what the day-to-day operation of that business entails and what resources would be needed to continue that business if the
+ceased to carry it on, including a specification of:
+critical staff and their respective roles;
+critical premises;
+IT systems, including details of data storage and data recovery arrangements;
+record-keeping systems, including how records are organised;
+all relevant bank accounts and payment facilities;
+, and their respective roles, including any outsourced service providers;
+all relevant legal documentation, including customer, service and supplier contracts;
+, using a structure chart showing:
+the legal entities in the
+the ownership structure of those entities; and
+the jurisdiction of those entities; and
+holds and manages any security for loans;
+the steps that would need to be implemented under the arrangements in place under
+facilitated by the
+to continue to be managed and administered;
+any terms in contracts that may need to be relied on to ensure
+facilitated by it will continue to be managed and administered under those arrangements; and
+systems can produce the detail specified in
+(Ongoing disclosures) for each
+facilitated by it.
+operator of an electronic system in relation to lending
+must put in place arrangements to ensure that its
+P2P resolution manual
+would be immediately available to:
+an administrator, receiver, trustee, liquidator or analogous officer appointed in respect of it or any material part of its property; and
+operator of an electronic system in relation to lending
+P2P resolution manual
+in the same place as its
+CASS resolution pack
+(CASS resolution pack) applies to it.
+operator of an electronic system in relation to lending
+must not accept, take, or receive the transfer of full ownership of
+an operator of an electronic system in relation to lending
+operating an electronic system in relation to non-P2P agreements
+it must also not accept, take, or receive the transfer of full ownership of
+non-P2P agreements
+management company
+must establish, implement and maintain accounting policies and procedures that enable it, at the request of the
+, to deliver in a timely manner to the
+financial reports which reflect a true and fair view of its financial position and which comply with all applicable accounting standards and rules.
+article 4(4) of the
+UCITS implementing Directive
+management company
+must monitor and, on a regular basis, evaluate the adequacy and effectiveness of its systems, internal control mechanisms and arrangements established in accordance with
+and take appropriate measures to address any deficiencies.
+article 4(5) of the
+UCITS implementing Directive
+should take account of the regular monitoring
+(and as if "should" appeared in that
+instead of "must") as explained in
+, but ignoring the cross-reference to
+Depending on the nature, scale and complexity of its business, it may be appropriate for a
+to form an audit committee. An audit committee could typically examine management's process for ensuring the appropriateness and effectiveness of systems and controls, examine the arrangements made by management to ensure compliance with requirements and standards under the
+regulatory system
+, oversee the functioning of the internal audit function (if applicable) and provide an interface between management and external auditors. It should have an appropriate number of
+non-executive directors
+and it should have formal terms of reference.
+should also consider the additional
+on risk-centric governance arrangements for effective risk management contained in
+The role undertaken by a
+non-executive director
+will vary from one
+expectation on how an operator of a
+personal pension scheme
+stakeholder pension scheme
+may take into account
+ESG financial considerations
+other financial considerations
+non-financial matters
+decision making, to demonstrate compliance with
+only applies where the
+personal pension scheme
+stakeholder pension scheme
+decision could have a material impact on a
+relevant policyholder’s
+returns and relates to a product where:
+the primary purpose of the product is to provide an
+risk is borne by a
+who is a natural person or a
+relevant policyholder
+decision making, an operator of a
+personal pension scheme
+stakeholder pension scheme
+should take into account
+ESG financial considerations
+other financial considerations
+, over the period of time that the
+reasonably considers is needed to achieve the objective of the
+other financial considerations
+in (3) may include (but are not limited to) interest rates, liquidity, concentration, exchange rate, political and counterparty risks.
+decision making in relation to a product, an operator of a
+personal pension scheme
+stakeholder pension scheme
+may take into account
+non-financial matters
+has good reason to consider that affected
+relevant policyholders
+would generally share the views on which the
+non-financial matters
+taking those matters into account would not involve a risk of a significant financial detriment to an affected
+(5) does not apply to a
+decision making in relation to a product (other than in relation to a
+pathway investment
+) that has been deliberately designed by the
+to take into account
+non-financial matters
+relevant policyholders
+make an active decision to select that product.
+
+
+Section: SYSC 6.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+SYSC 6.1 Compliance
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View SYSC 6.1 as PDF
+Updated: 06/12/23
+View SYSC 6 as PDF
+Updated: 06/12/23
+View SYSC as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+ESMA has also issued guidelines under article 16(3) of the ESMA Regulation covering certain aspects of the MiFID compliance function requirements. See
+https://www.esma.europa.eu/sites/default/files/library/esma35-36-1946_final_report_guidelines_on_certain_aspects_of_the_mifid_ii_compliance_function.pdf
+common platform firm
+MiFID Org Regulation
+applies, as summarised in
+apply as set out in the table below:
+Applicable rule or guidance
+Adequate policy and procedures
+Compliance function
+MiFID optional exemption firm
+third country firm
+in this chapter apply to them as if they were
+in accordance with
+those articles of the
+MiFID Org Regulation
+2.8AR and 3.2CR apply to them as if they were
+in accordance with
+must establish, implement and maintain adequate policies and procedures sufficient to ensure compliance of the
+including its managers, employees and
+appointed representatives
+(or where applicable,
+with its obligations under the
+regulatory system
+and for countering the risk that the
+might be used to further
+and article 12(1)(a) of the
+can take to reduce the risk that it might be used to further
+(Financial Crime Guide: A firm’s guide to countering financial crime risks) and
+(Financial Crime Thematic Reviews)
+management company
+operator of an electronic system in relation to lending
+must, taking into
+account the nature, scale and complexity of its business, and the nature and range of  financial services and activities
+undertaken in the course of that business, establish, implement and maintain adequate policies and procedures designed to detect any risk of failure by the
+to comply with its obligations under the
+regulatory system
+, as well as associated risks, and put in place adequate measures and procedures designed to minimise such risks and to enable the
+to exercise its powers effectively under the
+regulatory system
+article 10(1) of the
+UCITS implementing Directive
+should take account of the adequate policies and procedures
+(and as if should appeared in that
+instead of must) as explained in
+management company
+operator of an electronic system in relation to lending
+must maintain a permanent and effective compliance function which operates independently and which has the following responsibilities:
+to monitor and, on a regular basis, to assess the adequacy and effectiveness of the measures and procedures put in place in accordance with
+, and the actions taken to address any deficiencies in the
+compliance with its obligations; and
+to advise and assist the
+relevant persons
+responsible for carrying out
+regulated activities
+to comply with the
+obligations under the
+regulatory system
+article 10(2) of the
+UCITS implementing Directive
+should take account of the compliance function
+(and as if should appeared in that
+instead of must) as explained in
+, as it applies under (1), depending on the nature, scale and complexity of its business, it may be appropriate for a
+to have a separate compliance function.  Where a
+has a separate compliance function the
+should also take into account
+In order to enable the compliance function to discharge its responsibilities properly and independently, a
+management company
+operator of an electronic system in relation to lending
+must ensure that the following conditions are satisfied:
+the compliance function must have the necessary authority, resources, expertise and access to all relevant information;
+a compliance officer must be appointed and must be responsible for the compliance function and for any reporting as to compliance required by
+relevant persons
+involved in the compliance functions must not be involved in the performance of the
+services or activities they monitor;
+the method of determining the remuneration of the
+relevant persons
+involved in the compliance function must not compromise their objectivity and must not be likely to do so.
+article 10(3) of the
+UCITS implementing Directive
+In setting the method of determining the
+relevant persons
+involved in the compliance function:
+applies to will also need to comply with the
+dual-regulated firms Remuneration Code
+that the remuneration part of the
+applies to will also need to comply with it; and
+applies to will also need to comply with the
+MIFIDPRU Remuneration Code
+common platform firm
+management company
+and which carries on
+designated investment business
+with or for retail clients or professional clients must allocate to a
+the function of:
+having responsibility for oversight of the
+reporting to the
+in respect of that responsibility.
+SYSC 6.1.4A R (1)
+compliance means compliance with the rules in:
+(Conduct of Business sourcebook);
+(Collective Investment Schemes sourcebook);
+(Client Assets sourcebook); and
+(Insurance: Conduct of Business sourcebook).
+In setting the method of determining the
+relevant persons
+involved in the compliance function,
+full-scope UK AIFMs
+will need to comply with the
+AIFM Remuneration Code
+must appoint a compliance officer to be responsible for ensuring the
+meets its obligations under
+for any compliance
+has and for any reporting as to compliance which
+may be made under
+debt management firm
+credit repair firm
+also applies to a
+that meets the following conditions:
+it is a Class 1 firm as defined in
+(FCA senior managers regime for approved
+persons in SMCR firms) applies the
+compliance oversight
+is relevant to an
+appoint a compliance officer under
+or article 22(3) of the
+MiFID Org Regulation
+Taking account of the nature, scale and complexity of its activities,
+should have appropriate procedures to ensure that the
+removal or any other disciplinary sanctioning of the compliance
+officer does not undermine the independence of the compliance
+view, it will be appropriate, in many cases, for the
+removal or any other disciplinary sanctioning of the compliance
+officer to require the approval of a majority of the
+, including at least a majority of its members who do not
+perform any executive function in the
+management company
+operator of an electronic system in relation to lending
+need not comply with
+SYSC 6.1.4 R (3)
+SYSC 6.1.4 R (4)
+if it is able to demonstrate that in view of the nature, scale and complexity of its business, and the nature and range of financial services and activities,
+the requirements under those
+are not proportionate and that its compliance function continues to be effective.
+article 10(3) second paragraph of the
+UCITS implementing Directive
+should take account of the proportionality
+(and as if should appeared in that
+instead of must) as explained in
+The exemptions in
+are unlikely to apply to a
+operator of an electronic system in relation to lending
+offers lenders a
+
+
+Section: COBS 2.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+COBS 2.1 Acting honestly, fairly and professionall...
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View COBS 2.1 as PDF
+Updated: 06/12/23
+View COBS 2 as PDF
+Updated: 06/12/23
+View COBS as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+must act honestly, fairly and professionally in accordance with the best interests of its
+client's best interests rule
+designated investment business
+MiFID, equivalent third country or optional exemption business
+insurance distribution
+management company
+applies in relation to any
+, article 17(1) of the
+and article 14(1)(a) and (b) of the
+In relation to its
+eligible counterparty business
+must act honestly, fairly and professionally, taking into account the nature of the
+eligible counterparty
+and its business.
+article 30(1) of
+must not, in any communication relating to
+designated investment business
+exclude or restrict; or
+rely on any exclusion or restriction of;
+any duty or liability it may have to a
+regulatory system
+In order to comply with the
+client's best interests rule
+should not, in any communication to a
+designated investment business
+seek to exclude or restrict; or
+rely on any exclusion or restriction of;
+any duty or liability it may have to a
+other than under the
+regulatory system
+, unless it is honest, fair and professional for it to do so.
+The general law, including the
+Unfair Terms Regulations
+(for contracts entered into before 1 October 2015) and the
+also limits the scope for a
+to exclude or restrict any duty or liability to a
+full-scope UK AIFM
+act honestly, fairly and with due skill care and diligence in conducting their activities;
+act in the best interests of the
+it manages or the investors of the
+it manages and the integrity of the market;
+treat all investors fairly; and
+not allow any investor in an
+to obtain preferential treatment, unless such preferential treatment is disclosed in the relevant
+instrument constituting the fund
+article 12(1)(a), (b) and (f) and article 12(1) last paragraph of
+Articles 16 to 29 of the
+AIFMD level 2 regulation
+provide detailed rules supplementing the relevant provisions of Article 12(1) of
+
+
+Section: COBS 3.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+COBS 3.1 Application
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View COBS 3.1 as PDF
+Updated: 06/12/23
+View COBS 3 as PDF
+Updated: 06/12/23
+View COBS as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+The scope of this chapter is the same as that of the
+to which it relates.
+This chapter relates to parts of the
+whose application depends on whether a
+professional client
+eligible counterparty
+. However, it does not apply to the extent that another part of the
+provides for a different approach to
+categorisation. For example, a separate approach to
+categorisation is set out in the definition of a
+, in this chapter provisions marked “UK”
+business other than
+The sections in this chapter on general notifications (
+) and policies, procedures and records (
+) do not apply in relation to a
+that is neither:
+designated investment business
+MiFID or equivalent third country business
+ancillary service
+that does not constitute
+designated investment business
+conducts business for a
+MiFID or equivalent third country business
+regulated activities
+subject to this chapter;
+it must categorise that
+for such business in accordance with the provisions in this chapter that apply to
+MiFID or equivalent third country business
+, including those provisions applied to the
+equivalent business of a third country investment firm
+For example, the requirement concerning mixed business will apply if a
+MiFID investment firm
+third country investment firm
+on whether to invest in a
+. This is because the former is within the scope of
+and the latter is not. In such a case, the
+categorisation requirements prevail.
+The requirement does not apply where the
+MiFID or equivalent third country business
+is provided separately from the other
+regulated activities
+. Where this is the case, in accordance with
+7 (communications with clients) the basis on which the different activities will be performed, including any differences in the categorisations that apply, should be made clear to the
+
+
+Section: COBS 4.2
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+COBS 4.2 Fair, clear and not misleading communicat...
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View COBS 4.2 as PDF
+Updated: 06/12/23
+View COBS 4 as PDF
+Updated: 06/12/23
+View COBS as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+must ensure that a communication or a
+financial promotion
+is fair, clear and not misleading.
+applies in relation to:
+a communication by the
+designated investment business
+MiFID, equivalent third country or optional exemption business
+third party prospectus
+a communication to an
+eligible counterparty
+that is in relation to:
+MiFID or equivalent third country business
+third party prospectus
+insurance distribution
+a communication by the
+MiFID, equivalent third country or optional exemption business
+third party prospectus
+financial promotion
+excluded communication
+non-retail communication
+third party prospectus
+financial promotion
+As part of complying with (1), a
+must take into account the nature of the
+article 24(3) and article 30(1) of
+, article 17(2) of the
+and article 77 of the
+fair, clear and not misleading rule
+applies in a way that is appropriate and proportionate taking into account the means of communication,
+the information the communication is intended to convey and the nature of the
+and of its business, if any
+. So a communication addressed to a
+professional client
+eligible counterparty
+may not need to include the same information, or be presented in the same way, as a communication addressed to a
+COBS 4.2.1R(2)(b)
+does not limit the application of the
+fair, clear and not misleading rule
+COBS 4.2.1R (2) (a)
+.  So, for example, a communication in relation to
+designated investment business
+that is both a communication to a
+professional client
+financial promotion
+, will still be subject to the
+fair, clear and not misleading rule
+article 30(1) of
+and recital 65 to the
+MiFID Org Regulation
+, article 17(2) of the
+Part 7 (Offences relating to Financial Services) of the
+Financial Services Act 2012
+creates criminal offences relating to certain misleading statements and practices.
+should ensure that a
+financial promotion
+for a product or service that places a
+capital at risk makes this clear;
+that quotes a yield figure gives a balanced impression of both the short and long term prospects for the
+that promotes an
+or service whose charging structure is complex, or in relation to which the
+will receive more than one element of remuneration, includes the information necessary to ensure that it is fair, clear and not misleading and contains sufficient information taking into account the needs of the recipients;
+or both as its regulator and refers to matters not regulated by either the
+or both makes clear that those matters are not regulated by the
+packaged products
+stakeholder products
+not produced by the
+, gives a fair, clear and not misleading impression of the producer of the product or the manager of the underlying investments.
+A communication or a
+financial promotion
+should not describe a feature of a product or service as “guaranteed”, “protected” or “secure”, or use a similar term unless:
+that term is capable of being a fair, clear and not misleading description of it; and
+communicates all of the information necessary, and presents that information with sufficient clarity and prominence, to make the use of that term fair, clear and not misleading.
+If, in relation to a particular communication or
+financial promotion
+takes reasonable steps to ensure it complies with the
+fair, clear and not misleading rule
+, a contravention of that
+does not give rise to a right of action under section 138D of the
+
+
+Section: COBS 6.1
+----------------------------------------
+We use necessary cookies to make our site work (for example, to manage your usage journey on the site). We also use some non-essential cookies (including third-party cookies) to help us improve the site functionality and user experience. For more information, on how these cookies work please see our
+. Our ‘Manage cookies’ option will allow you to enable and disable the cookies. By clicking ‘Accept Cookies’ on this banner, you accept our use of optional cookies.
+Check your settings below and select the cookies you’re happy with.
+Strictly Necessary Cookies
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any information which allows us to identify you unless you are logged into your account.
+Performance Cookies
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site and will not be able to monitor its performance.
+Functional Cookies
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Targeting Cookies
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly information which allows us to identify you personally but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Find out more about
+www.allaboutcookies.org
+Skip to main content
+COBS 6.1 Information about the firm and compensati...
+Table of Contents
+Related Sections
+Browse by topics
+Level 3 Materials
+Legal Instruments
+Add to favourites
+View Full Screen
+View COBS 6.1 as PDF
+Updated: 06/12/23
+View COBS 6 as PDF
+Updated: 06/12/23
+View COBS as PDF
+Updated: 06/12/23
+Handbook Publications
+Consultation papers, Discussion papers, Policy statements
+Derivations & destinations
+This section applies to a
+designated investment business
+MiFID, equivalent third country or optional exemption business
+insurance distribution activities
+basic advice on stakeholder products
+in accordance with the
+, this section does not apply to that service.
+This section imposes requirements relating to disclosure of information to
+that are additional to the general requirement in
+with the following general information, if relevant:
+the name and address of the
+, and the contact details necessary to enable a
+to communicate effectively with the
+the methods of communication to be used between the
+including, where relevant, those for the sending and reception of orders;
+a statement of the fact that the
+is authorised by the
+is acting through an
+appointed representative
+, a statement of this fact
+the nature, frequency and timing of the reports on the performance of the service to be provided by the
+in accordance with the
+on the provision of services (
+in the case of a
+common platform firm
+, a description, which may be provided in summary form, of the
+conflicts of interest policy
+other than in the case of a
+common platform firm
+material interest
+or conflict of interest may or does arise, the manner in which the
+will ensure fair treatment of the
+in the case of a
+common platform firm
+, at any time that the
+requests it, further details of the
+conflicts of interest policy
+disclosing details of its authorisation should refer to the appropriate forms of words set out in
+GEN 4 Annex 1A R
+manages investments
+must establish an appropriate method of evaluation and comparison such as a meaningful benchmark, based on the investment objectives of the
+and the types of
+designated investments
+portfolio, so as to enable the
+manage investments
+must provide the
+with such of the following information as is applicable:
+information on the method and frequency of valuation of the
+designated investments
+details of any delegation of the discretionary management of all or part of the
+designated investments
+a specification of any benchmark against which the performance of the
+portfolio will be compared;
+designated investments
+that may be included in the
+portfolio and types of transaction that may be carried out in those
+designated investments
+, including any limits; and
+the management objectives, the level of risk to be reflected in the manager's exercise of discretion, and any specific constraints on that discretion.
+designated investments
+client money chapter
+must provide that
+with the following information:
+designated investments
+may be held by a third party on behalf of the
+the responsibility of the
+under the applicable national law for any acts or omissions of the third party; and
+the consequences for the
+of the insolvency of the third party;
+if applicable, that the
+designated investments
+belonging to the
+may be held in an omnibus account by a third party and a prominent warning of the resulting risks;
+if it is not possible under national law for
+designated investments
+held with a third party to be separately identifiable from the proprietary
+designated investments
+of that third party or of the
+, that fact and a prominent warning of the resulting risks;
+if applicable, that accounts that contain
+designated investments
+belonging to that
+are or will be subject to the law of a jurisdiction other than that of the
+, an indication that the rights of the
+relating to those instruments or money may differ accordingly;
+a summary description of the steps which it takes to ensure the protection of any
+designated investments
+belonging to the
+it holds, including summary details of any relevant investor compensation or deposit guarantee scheme which applies to the
+by virtue of its activities in the
+designated investments
+must inform the client:
+if applicable, about the existence and the terms of any security interest or lien which the
+has or may have over the
+designated investments
+, or any right of set-off it holds in relation to the
+designated investments
+if applicable, that a depositary may have a security interest or lien over, or right of set-off in relation to those instruments or money.
+within (1) must also, before entering into
+securities financing transactions
+designated investments
+held by it on behalf of a
+, or before otherwise using such
+designated investments
+for its own account or the account of another
+, in good time before the use of those
+designated investments
+, with clear, full and accurate information on the obligations and responsibilities of the
+with respect to the use of those
+designated investments
+, including the terms for their restitution, and on the risks involved.
+subject to either or both the
+client money rules
+are reminded of the information requirements concerning
+(Prime brokerage agreement disclosure annex) and
+(Information to clients concerning custody assets and client money).
+with information on costs and associated charges including, if applicable:
+the total price to be paid by the
+in connection with the
+designated investment
+designated investment business
+,including all related fees, commissions, charges and expenses, and all taxes payable via the
+or, if an exact price cannot be indicated, the basis for the calculation of the total price so that the
+can verify it. The commissions charged by the
+must be itemised separately in every case;
+if any part of the total price referred to (1) is to be paid in or represents an amount of foreign currency, an indication of the currency involved and the applicable currency conversion rates and costs;
+notice of the possibility that other costs, including taxes, related to transactions in connection with the
+designated investment
+designated investment business
+may arise for the
+that are not paid via the
+or imposed by it; and
+the arrangements for payment or other performance.
+on inducements in
+may also require a
+to disclose information to a
+in relation to benefits provided to the
+with the information required by this section in good time before the provision of
+designated investment business
+unless otherwise provided by this
+may instead provide that information immediately after starting to provide
+designated investment business
+was unable to comply with (1) because, at the request of the
+, the agreement was concluded using a means of distance communication
+which prevented the
+from doing so; and
+in any case where the
+on voice telephony communications (
+does not otherwise apply, the
+complies with that
+in relation to the
+should take into account
+COBS 8.1.3 R (1)
+, which requires earlier disclosure of some items of information covered in this section.
+Except where expressly provided, a
+must provide the information required by this section in a
+or via a website (where it does not constitute a
+website conditions
+in good time about any material change to the information provided under this section which is relevant to a service that the
+is providing to that
+must provide this notification in a
+if the information to which it relates was given in a
+need not treat each of several transactions in respect of the same type of
+financial instrument
+as a new or different service and so does not need to comply with the disclosure
+in this chapter in relation to each transaction.
+should ensure that the
+has received all relevant information in relation to a subsequent transaction, such as details of product charges that differ from those disclosed in respect of a previous transaction.
+must make available to a
+, who has used or intends to use the
+services, information necessary for the identification of the
+compensation scheme
+participant firm
+The information under (1) must include the amount and scope of the cover offered by the
+compensation scheme
+must provide, on the
+request, information concerning the conditions governing compensation and the formalities which must be completed to obtain compensation.
+The information provided for in this
+must be made available in a
+or via a website if the
+website conditions
+are satisfied in the official language or languages of the
+article 10(1) and (2) of the
+Investor Compensation Directive
+are reminded of the general record-keeping requirements in
